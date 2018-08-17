@@ -17,3 +17,7 @@ Candy - is a browser framework. Candy provides connection of browser-based appli
 3. **BlockExplorer**
 
 A tool that allows you to view and analyze the content and status of the blockchain network. The tool supports additional modules for integration of block parsers and external analyzers
+
+4. **Candy Server**
+
+Deprecated component. Candy Serwer was a tool for running DApps. Subsequently, the functional was moved to the Node
