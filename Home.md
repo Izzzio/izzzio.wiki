@@ -13,3 +13,7 @@ Node - is a most important part. The important functions like communication, app
 2. **Candy**
 
 Candy - is a browser framework. Candy provides connection of browser-based applications directly to the blockchain network . Such an application becomes a full-fledged member of the network, with limited functionality.
+
+3. **BlockExplorer**
+
+A tool that allows you to view and analyze the content and status of the blockchain network. The tool supports additional modules for integration of block parsers and external analyzers
