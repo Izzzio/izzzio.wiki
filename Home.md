@@ -4,7 +4,7 @@
 
 The iZ³ development team adheres to the idea of universalization and simplification of blockchain technologies.
 
-We creating new kind of blockchain DApp Framework which we call: DApp operating system. DAOS contain several decided components:
+We creating new kind of blockchain DApp Platform which we call: DApp operating system. DAOS contain several decided components:
 
 1. **Node**
 
