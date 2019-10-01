@@ -101,3 +101,6 @@ keyLength: 2048,                        //Длина ключа (передае�
 
 plugins: []                             //Массив со списком загружаемых плагинов (кроме плагинов консенсусов)
 ```
+
+Пример реального конфигурационного файла можно найти в репозитории конфигурации BigNet: [https://github.com/Izzzio/izzzio/blob/master/BigNet/config.json](https://github.com/Izzzio/izzzio/blob/master/BigNet/config.json)
+
