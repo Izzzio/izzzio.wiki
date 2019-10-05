@@ -23,4 +23,9 @@ A tool that allows you to view and analyze the content and status of the blockch
 Deprecated component. Candy Serwer was a tool for running DApps. Subsequently, the functional was moved to the Node
 
 ## IZZZIO Docs
-[Configuration](EN-Configuration)
+[1. Configuration](EN-Configuration)
+[2. Starting custom network](EN-Starting-custom-network)
+[3. DApps Intro](EN-DApps-Intro)
+[3.1 DApps](EN-DApps)
+[4. EcmaContracts](EN-EcmaContracts)
+[4.1 EcmaContracts Programming](EN-EcmaContracts-Programming)
