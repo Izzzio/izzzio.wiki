@@ -60,39 +60,39 @@ validators: []                      //Additional consensus plugins. IMPORTANT: C
 
 emptyBlockInterval: 10000,          //Interval for checking whether to create empty block
 
-maxTransactionAtempts: 5,           //Сколько попыток добавить блок предпренимается до решения отмены добавления блока в сеть
+maxTransactionAtempts: 5,           //How many attempts to add a block are made before cancelling adding a block to the chain
 
-checkExternalConnectionData: false, //Проверять внешние данные на соответствие (конфигурации других узлов)
+checkExternalConnectionData: false, //Check external nodes configuration
 
-enableMessaging: false,             //Разрешить использование шины сообщений (необходима для некоторых консенсусов)
+enableMessaging: false,             //Allow the use of a messaging bus (required for some consensus)
 
-recieverAddress: '123',             //Внутресетевой адрес узла сети. Используется в шине сообщений, а также протоколе StarWave
+recieverAddress: '123',             //Internal node network address. Used by messaging bus and StarWave protocol
 
-messagingMaxTTL: 3,                 //Максимальный предел скачков сообщения
+messagingMaxTTL: 3,                 //Max messages hops
 
-maximumInputSize: 2 * 1024 * 1024,  //Максимальный объем обрабатываемых данных от внешних узлов. Рекомендуется не больше 15 мб
+maximumInputSize: 2 * 1024 * 1024,  //Maximum incoming data. Recommended no more than 15 mb
 
-allowMultipleSocketsOnBus: false,   //Разрешить на подключение сокетов с разными адресами на один адрес узла
+allowMultipleSocketsOnBus: false,   //Allow to sockets connection with different addresses to one host address
 
-walletFile: './wallet.json',        //Адрес файла кошелька
+walletFile: './wallet.json',        //Wallet file path
 
-workDir: '.',                       //Рабочая директория
+workDir: '.',                       //Working dir path
 
-blocksDB: 'blocks',                 //Как хранить БД блоков: false - для хранения в ОЗУ, mem://blocks.json для хранения в ОЗУ и записи на ПЗУ при выгрузке. Строка, для хранения на диске.
+blocksDB: 'blocks',                 //How to store the blocks database: false - for storage in RAM, mem: //blocks.json for storage in RAM and write to ROM during unloading. A string to store on disk.
 
-blocksSavingInterval: 300000,       //Интервал сохранения блоков. false = для отключения автосохранения, или количество милилсекунд
+blocksSavingInterval: 300000,       //Block save interval. false = to disable autosave, or the number of milliseconds
 
-appEntry: false,                    //Точка входа в "приложение" DApp. False - если не требуется
+appEntry: false,                    //The entry point to the DApp "app." False - if not required
 
-startMessage: false,                //Сообщение, которое выводится при запуске узла
+startMessage: false,                //The message that prints when the node starts
 
-ecmaContract: {                     //Конфигурация смарт контрактов EcmaContracts
+ecmaContract: {                     //EcmaContracts smart contracts functionality
 
-     enabled: true,                          //Система обработки контрактов включена
+     enabled: true,                          //Enable smart contracts
 
-     allowDebugMessages: false,              //Разрешает вывод сообщений смарт контрактам (используется для отладки)
+     allowDebugMessages: false,              //Allows cmart contracts prints messages to console
 
-     contractInstanceCacheLifetime: 10000,   //Время жизни экземпляра виртуальной машины контракта
+     contractInstanceCacheLifetime: 10000,   //Contract virtual machine instance lifetime
 }
 
 masterContract: 5                       //Главный контракт в системе. Должен поддерживать методы управления ресурсами
