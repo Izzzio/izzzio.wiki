@@ -24,8 +24,13 @@ Deprecated component. Candy Serwer was a tool for running DApps. Subsequently, t
 
 ## IZZZIO Docs
 [1. Configuration](EN-Configuration)
+
 [2. Starting custom network](EN-Starting-custom-network)
+
 [3. DApps Intro](EN-DApps-Intro)
+
 [3.1 DApps](EN-DApps)
+
 [4. EcmaContracts](EN-EcmaContracts)
+
 [4.1 EcmaContracts Programming](EN-EcmaContracts-Programming)
