@@ -20,45 +20,45 @@ initialPeers: []                    //List of initial nodes address
 
 allowMultipleConnectionsFromIp: true,//Allow multiple p2p connections from a single address. Recommended values: False - if the network has a lot of loops, True - if a proxy server is used for the connection
 
-maxPeers: 80,                       //Максимальное количество p2p подключений
+maxPeers: 80,                       //Max p2p connections
 
-upnp: {                             //Конфигурация автоматического поиска узлов с помощью DNS запроса
+upnp: {                             //Configuring automatic host lookups using a DNS query
 
-    enabled: true,                      //Включить автоматическое обнаружение узлов в сети
+    enabled: true,                      //Enable lookup
 
-    token: 'iz3node'                    //Токен по которому узел будет искать другие узлы
-
-}
-
-networkPassword: '',                //"пароль" доступа к сети. Используется для создания приватных сетей
-
-blockAcceptCount: 20,               //Количеств блоков подтверждения транзакции (LC)
-
-hearbeatInterval: 10000,            //Внутренний таймер узла. Влияет на скорость повторных попыток подключений, сохранения состояний на диск и т.д.
-
-peerExchangeInterval: 5000,         //Частота обмена списками пиров
-
-maxBlockSend: 600,                  //Максимальное количество отправляемых блоков. Должно быть больше blockQualityCheck (LC)
-
-blockQualityCheck: 100,             //Количество блоков "сверх", которые запрашиваются для проверки валидности цепочки (LC)
-
-limitedConfidenceBlockZone: 288,    //Зона "доверия" (LC). Цепочку ранее этой зоны менять нельзя. Должно быть больше blockQualityCheck
-
-generateEmptyBlockDelay: 300 * 1000,//Частота создания пустых блоков при простое сети. false - для отключения
-
-blockHashFilter: {                   //Фильтр корректных блоков для LCPoA
-
-    blockEndls: []                   //4 символа в коце блока. Сюда должен попасть совпадающий с Genesis Block хеш
+    token: 'iz3node'                    //Search token. Shoud be same in whole network
 
 }
 
-genesisTiemstamp: 1492004951 * 1000, //Таймстамп 0 блока сети в миллисекундах
+networkPassword: '',                //Network password. Used to create private networks.
 
-lcpoaVariantTime: 1,                //Количество милилсекунд, требуемое на генерацию одного хеша блока (LCPoA)
+blockAcceptCount: 20,               //Number of Transaction Confirmation Blocks (LC Mechanism)
 
-validators: []                      //Плагины дополнительных консенсусов. ВАЖНО: Передача блоков плагинам консенсусов идёт в том-же порядке, в котором они указаны в этом параметре.
+hearbeatInterval: 10000,            //Node internal timer. It affects the speed of repeated attempts to connect, save states to disk, etc. (msec)
 
-emptyBlockInterval: 10000,          //Интервал проверки необходимости выпуска пустого блока
+peerExchangeInterval: 5000,         //Peer List Exchange Frequency (msec)
+
+maxBlockSend: 600,                  //The maximum number of blocks to send. Must be bigger than blockQualityCheck (LC Mechanism)
+
+blockQualityCheck: 100,             //Number of over blocks that are requested to verify chain validity (LC Mechanism)
+
+limitedConfidenceBlockZone: 288,    //Confidence zone (LC Mechanism). The chain cannot be changed before this zone. Must be bigger than blockQualityCheck
+
+generateEmptyBlockDelay: 300 * 1000,//The frequency of creating empty blocks when no blocks are created in the network. false - to disable
+
+blockHashFilter: {                   //LCPoA hash validity filter
+
+    blockEndls: []                   //4 characters at the end of the block hash. This must have a hash matching the Genesis Block
+
+}
+
+genesisTiemstamp: 1492004951 * 1000, //Genesis block timestamp (msec)
+
+lcpoaVariantTime: 1,                //The number of milliseconds required to generate one block hash (LCPoA)
+
+validators: []                      //Additional consensus plugins. IMPORTANT: Consensus plug-ins proceeds blocks in the same order in which they are specified in this parameter.
+
+emptyBlockInterval: 10000,          //Interval for checking whether to create empty block
 
 maxTransactionAtempts: 5,           //Сколько попыток добавить блок предпренимается до решения отмены добавления блока в сеть
 
