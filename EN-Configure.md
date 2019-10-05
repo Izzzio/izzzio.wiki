@@ -95,16 +95,16 @@ ecmaContract: {                     //EcmaContracts smart contracts functionalit
      contractInstanceCacheLifetime: 10000,   //Contract virtual machine instance lifetime
 }
 
-masterContract: 5                       //Главный контракт в системе. Должен поддерживать методы управления ресурсами
+masterContract: 5                       //The main contract in the system. Must support resource management methods
 
-hashFunction: 'SHA256',                 //Функция, используемая для вычисления хэша. Регистрируется плагинами
+hashFunction: 'SHA256',                 //Hash function name. (Registred by plugins)
 
-signFunction: '',                       //Функция вычисления цифровой подписи и генерации паролей(пусто-по умолчанию), варианты: 'GOST' 'GOST256' 'NEWRSA'
+signFunction: '',                       //Digital Signature function. Empty for default (Registred by plugins)
 
-keyLength: 2048,                        //Длина ключа (передается в некоторые из плагинов)
+keyLength: 2048,                        //DS key length (for some plugins)
 
-plugins: []                             //Массив со списком загружаемых плагинов (кроме плагинов консенсусов)
+plugins: []                             //List of enabled plugins (exclude consensus plugins)
 ```
 
-Пример реального конфигурационного файла можно найти в репозитории конфигурации BigNet: [https://github.com/Izzzio/izzzio/blob/master/BigNet/config.json](https://github.com/Izzzio/izzzio/blob/master/BigNet/config.json)
+An example of a life configuration file can be found in the BigNet configuration repository:[https://github.com/Izzzio/izzzio/blob/master/BigNet/config.json](https://github.com/Izzzio/izzzio/blob/master/BigNet/config.json)
 
