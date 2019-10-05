@@ -21,3 +21,6 @@ A tool that allows you to view and analyze the content and status of the blockch
 4. **Candy Server**
 
 Deprecated component. Candy Serwer was a tool for running DApps. Subsequently, the functional was moved to the Node
+
+## IZZZIO Docs
+[Configuration](EN-Configuration)
