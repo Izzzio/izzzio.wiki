@@ -95,3 +95,15 @@ class App extends DApp {
 To start DApp, you need to add the _appEntry_ parameter to config.json and specify the path to the entry point to the application. For example, "appEntry": "./BigNet/startNetwork.js", from the BigNet/configStart.json file in the repository.
 
 After starting DApp, the contract will be deployed to the network, and its address will be displayed on the screen.
+
+**Deploy by API**
+
+To deploy by API, use the method _deployContract_
+
+Request:
+**POST** _contracts/ecma/deployContract_
+* **resourceRent ** - Number (from 0). Amount of tokens using for resources rent 
+* **source ** - String. Smart contract source code in JavaScript
+
+Response:
+Block object with new deploy contract block
