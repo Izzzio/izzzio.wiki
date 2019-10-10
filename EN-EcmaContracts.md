@@ -71,6 +71,7 @@ global.registerContract(TestToken);
 
 ## Contract deploy
 ### Deploy with DApp
+
 One way to deploy a contract using the DApp SDK.
 
 DApp deploy example:
@@ -92,7 +93,8 @@ class App extends DApp {
 }
 ```
 
-To start DApp, you need to add the _appEntry_ parameter to config.json and specify the path to the entry point to the application. For example, "appEntry": "./BigNet/startNetwork.js", from the BigNet/configStart.json file in the repository.
+**Remind**
+> To start DApp, you need to add the _appEntry_ parameter to config.json and specify the path to the entry point to the application. For example, "appEntry": "./BigNet/startNetwork.js", from the BigNet/configStart.json file in the repository.
 
 After starting DApp, the contract will be deployed to the network, and its address will be displayed on the screen.
 
@@ -103,9 +105,22 @@ To deploy by API, use the method _deployContract_
 Request:
 
 **POST** _contracts/ecma/deployContract_
-* **resourceRent ** - Number (from 0). Amount of tokens using for resources rent 
-* **source ** - String. Smart contract source code in JavaScript
+* **resourceRent** - Number (from 0). Amount of tokens using for resources rent 
+* **source** - String. Smart contract source code in JavaScript
 
 Response:
 
 Block object with new deploy contract block
+
+## Contract interaction
+### From DApp
+
+To interact with contracts in the IZZZIO network we recommend to use the ecmaContracts methods from the DApp SDK. For example, to get the total number of existing token contract tokens, you can use the method:
+
+```javascript
+let supply = await that.contracts.ecmaPromise.callMethodRollback(CONTRACT_ADDRESS, 'totalSupply', [], {});
+```
+
+Calling this method calls the _totalSupply_ method from the contract. After completion of execution, the state of the contract is rolled back to the state before calling, and the value returned by the totalSupply method is returned, i.e. total number of existing tokens.
+
+To interact with some standard contract formats there are built-in wrapper classes that make it easier to call methods and get properties. For example for IZ3 Token the wrapper class is TokenContractConnector. You can use it like this:
