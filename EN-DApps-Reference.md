@@ -277,4 +277,38 @@ Mint new tokens
 Args:
 * **amount** (string) – Amount for minting
 ***
+Get contract info
 
+**_async_ contract()**
+
+**Returns**: contract info object
+***
+
+Executing a method from another pay contract
+
+**_async_ pay(address, method, txAmount, args)**
+
+Args:
+* **address** (string) – Address of contract for paying
+* **method** (string) – Paying method
+* **txAmount** (string) – Transaction amount
+* **args** (array) – Method calling arguments
+
+**Returns**: Block object with transaction
+***
+Example:
+```javasctipt
+const DApp = require(global.PATH.mainDir + '/app/DApp');
+const TokenContractConnector = require(global.PATH.mainDir + '/modules/smartContracts/connectors/TokenContractConnector');
+
+class TestDApp extends DApp {
+    async init(){
+        let mainToken = new TokenContractConnector(this.ecmaContract, this.getMasterContractAddress());
+
+        console.log(await mainToken.balanceOf(this.getCurrentWallet().id)); //Prints balance of current wallet
+
+        //Calls processPayment method from contract SOME_CONTRACT_ADDRESS with arguments ['Hello'] with payments state and send 1 token to contract
+        await mainToken.pay(SOME_CONTRACT_ADDRESS, "processPayment", '1', ['Hello']);
+    }
+
+```
