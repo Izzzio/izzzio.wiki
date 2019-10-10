@@ -59,3 +59,16 @@ Args:
 * data (string) – Warning message
 
 ***
+
+Example:
+```javascript
+const DApp = require(global.PATH.mainDir + '/app/DApp');
+const logger = new (require(global.PATH.mainDir + '/modules/logger'))("TestDApp");
+
+class TestDApp extends DApp {
+    init(){
+        logger.info('Test DApp ready!'); //Prints "Fri, 01 Feb 2019 14:12:48 GMT Info:  TestDApp: Test DApp ready"
+    }
+
+}
+```
