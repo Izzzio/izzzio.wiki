@@ -241,3 +241,15 @@ Args:
 * **contractAddress** (string) - Connection contract address
 
 ***
+**_async_ balanceOf(address)**
+
+Args:
+* **address**– Address for checking balance
+
+**Returns**: address tokens balance
+***
+**_async_ totalSupply()**
+
+**Returns**: tokens total supply
+***
+
