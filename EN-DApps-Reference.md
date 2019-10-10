@@ -206,3 +206,16 @@ Optional entities:
 * **ecmaContract** - instance of the smart contract object (if enabled)
 * **dapp** - instance of the decentralized application object (if enabled)
 * **terminating** - shutdown flag (true/false)
+
+Example:
+```javascript
+const DApp = require(global.PATH.mainDir + '/app/DApp');
+const storj = require(global.PATH.mainDir + '/modules/instanceStorage');
+
+class TestDApp extends DApp {
+    init(){
+        console.log(storj.get('config').p2pPort); //6015
+    }
+
+}
+```
