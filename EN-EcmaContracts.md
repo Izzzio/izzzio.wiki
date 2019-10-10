@@ -124,3 +124,13 @@ let supply = await that.contracts.ecmaPromise.callMethodRollback(CONTRACT_ADDRES
 Calling this method calls the _totalSupply_ method from the contract. After completion of execution, the state of the contract is rolled back to the state before calling, and the value returned by the totalSupply method is returned, i.e. total number of existing tokens.
 
 To interact with some standard contract formats there are built-in wrapper classes that make it easier to call methods and get properties. For example for IZ3 Token the wrapper class is TokenContractConnector. You can use it like this:
+
+```javascript
+let token = new TokenContractConnector(that.ecmaContract, CONTRACT_ADDRESS);
+
+//Analog for callMethodRollback(CONTRACT_ADDRESS, 'totalSupply', [], {});
+let supply =  await token.totalSupply();
+
+//Creates transaction for 10 tokens
+await token.transfer(SOME_ADDRESS,'10');
+```
