@@ -219,3 +219,25 @@ class TestDApp extends DApp {
 
 }
 ```
+
+## Connectors
+DApp connectors are wrapper classes that implement a simplified interface for interacting with certain types of contracts.
+
+### ContractConnector
+Require path: `modules/smartContracts/connectors/ContractConnector`
+
+Base abstract class for connectors. Allows you to register methods and their aliases.
+
+### TokenContractConnector
+Require path: `modules/smartContracts/connectors/TokenContractConnector`
+
+A connector class that implements interaction with a token contract for DApp
+***
+
+**new TokenContractConnector(EcmaContractsInstance, contractAddress)**
+
+Args:
+* **EcmaContractsInstance**– Instance of EcmaContracts object
+* **contractAddress** (string) - Connection contract address
+
+***
