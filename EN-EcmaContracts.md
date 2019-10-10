@@ -66,3 +66,5 @@ class TestToken extends TokenContract{
 //Register contract class in virtual environment
 global.registerContract(TestToken);
 ```
+
+> The contract inherits the basic methods of the IZ3T standard from the TokenContract class. When the contract deployed, tokens will be issued to the address CONTRACT_OWNER. Accounting for the number and movement of tokens is done inside the TokenRegister declared in TokenContract
