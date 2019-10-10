@@ -33,4 +33,4 @@ Deprecated component. Candy Serwer was a tool for running DApps. Subsequently, t
 
 [4. EcmaContracts](EN-EcmaContracts)
 
-[  4.1 EcmaContracts Programming](EN-EcmaContracts-Programming)
+[  4.1 EcmaContracts Reference](EN-EcmaContracts-Reference)
