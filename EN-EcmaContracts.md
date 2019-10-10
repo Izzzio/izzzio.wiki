@@ -66,5 +66,28 @@ class TestToken extends TokenContract{
 //Register contract class in virtual environment
 global.registerContract(TestToken);
 ```
-
+**Remind**
 > The contract inherits the basic methods of the IZ3T standard from the TokenContract class. When the contract deployed, tokens will be issued to the address CONTRACT_OWNER. Accounting for the number and movement of tokens is done inside the TokenRegister declared in TokenContract
+
+## Contract deploy
+**Deploy with DApp**
+One way to deploy a contract using the DApp SDK.
+
+DApp deploy example:
+```javascript
+const CONTRACT_CODE = ''; //Deploying contract source
+
+const RESOURCES = 1; //Amount of tokens using for resources rent 
+
+//DApp SDK IZZZIO module
+const DApp = require(global.PATH.mainDir + '/app/DApp');
+
+class App extends DApp {
+        init() {
+            that = this;
+            that.contracts.ecmaContract.deployContract(CONTRACT_CODE, RESOURCES, function (deployedContract) {
+                    console.log('Contract deployed at address', deployedContract.address);
+            });
+        };
+}
+```
