@@ -150,4 +150,14 @@ Args:
 
 **Throws:** Exception
 
-***
+
+Example:
+```javascript
+class Test extends Contract {
+    init(){
+        super.init();
+        assert.gt(100,200,'100 can\'t be greather than 200');
+    }
+
+}
+```
