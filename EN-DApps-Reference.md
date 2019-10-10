@@ -150,6 +150,7 @@ Args:
 
 **Throws:** Exception
 
+***
 
 Example:
 ```javascript
@@ -161,3 +162,47 @@ class Test extends Contract {
 
 }
 ```
+
+### instanceStorage
+Require path: `modules/instanceStorage`
+
+Provides access to created global object instances by keys.
+
+***
+Get element from storage
+
+**get(key)**
+
+Args:
+* **key** – Instance key
+
+**Returns**: Instance object or **null**
+
+***
+
+Put element to storage
+
+**put(key, object)**
+
+Args:
+* **key** – Instance key
+* **object** – Instance object
+
+***
+
+By default, instanceStorage contains the following entities:
+
+* **Blockchain** - the main instance of the blockchain object
+* **config** - instance of the configuration file object
+* **wallet** - current wallet
+* **blocks** - block data storage
+* **blockHandler** - instance of the block handler object
+* **frontend** - an instance of the RPC/API interface and frontend object
+* **transactor** - instance of the transactions control object
+* **cryptography** - an instance of a cryptography object
+* **blockchainObject** - blockchain object alias
+
+Optional entities:
+* **ecmaContract** - instance of the smart contract object (if enabled)
+* **dapp** - instance of the decentralized application object (if enabled)
+* **terminating** - shutdown flag (true/false)
