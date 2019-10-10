@@ -70,7 +70,7 @@ global.registerContract(TestToken);
 > The contract inherits the basic methods of the IZ3T standard from the TokenContract class. When the contract deployed, tokens will be issued to the address CONTRACT_OWNER. Accounting for the number and movement of tokens is done inside the TokenRegister declared in TokenContract
 
 ## Contract deploy
-**Deploy with DApp**
+### Deploy with DApp
 One way to deploy a contract using the DApp SDK.
 
 DApp deploy example:
@@ -96,7 +96,7 @@ To start DApp, you need to add the _appEntry_ parameter to config.json and speci
 
 After starting DApp, the contract will be deployed to the network, and its address will be displayed on the screen.
 
-**Deploy by API**
+### Deploy by API
 
 To deploy by API, use the method _deployContract_
 
