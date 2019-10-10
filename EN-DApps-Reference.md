@@ -253,3 +253,28 @@ Args:
 **Returns**: tokens total supply
 ***
 
+Create token transaction
+
+**_async_ transfer(to, amount)**
+
+Args:
+* **to** (string) – Address for sending tokens
+* **amount** (string) – Amount of tokens in transaction
+***
+
+Burn tokens
+
+**_async_ burn(amount)**
+
+Args:
+* **amount** (string) – Amount for burning
+***
+
+Mint new tokens
+
+**_async_ mint(amount)**
+
+Args:
+* **amount** (string) – Amount for minting
+***
+
