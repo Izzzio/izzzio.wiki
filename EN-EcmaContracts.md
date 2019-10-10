@@ -15,3 +15,14 @@ Also EcmaContracts supports plugins for improve smart-contracts. For example, th
 * The names of all private methods and properties must starts with the “_” character to prevent external access to them
 * Do not use a standard class constructor. To initialize a class, you must use the **init** and **deploy** method to handle the first run.
 * To save data between instances, you need to use the saved objects KeyValue, TypedKeyValue, BlockchainArray, BlockchainMap
+
+## Recommendations
+These recommendations will avoid most of the mistakes in designing and writing a contract. **Remember that a running contract cannot be modified or updated in the future!**
+
+* To implement a token, use the TokenRegister data type or inherit a contract from TokenContract
+* To work with numbers (like balances) use the BigNumber class
+* It is recommended to inherit any contract from the Contract class, which implements the basic data protection and processing systems for contracts
+* Check all input data for types, as well as mandatory data conversion to the desired type
+* Perform contract execution environment checks using assert and others
+* Important data, such as the address of the contract holder, should be determined in advance in a constant before the contract class
+* Remember that the data recorded on the blockchain is open and accessible to everyone.
