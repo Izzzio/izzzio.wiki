@@ -30,3 +30,37 @@ These recommendations will avoid most of the mistakes in designing and writing a
 ## Optimization
 * Minimize reading and writing data to stored objects KeyValue, TypedKeyValue, BlockchainArray, BlockchainMap
 * Minimize or not use loops with iteration of an indefinite or very large number of elements
+
+## Creating simple token
+
+The IZZZIO blockchain uses its own standard for describing token contracts, similar to the ERC20 standard of the Ethereum blockchain, but with some differences. The IZ3 Token standard (IZ3T) requires certain methods and properties implemented in the contract. Most of these methods are already implemented in the built-in TokenContract class, from which it is recommended to inherit any token contract.
+
+An example of a simple token that complies with the IZ3T standard and security recommendations:
+
+`//Определение размера эмиссии
+const EMISSION = 10000;
+
+//Определение адреса владельца контракта
+const CONTRACT_OWNER = 'SOME_ADDR';
+
+class TestToken extends TokenContract{
+
+    //Инициализация токена. Обратите внимание, что init используется в качестве конструктора
+    init() {
+        super.init(EMISSION);
+    }
+
+    //Свойство данных о контракте
+    get contract() {
+        return {
+            name: 'Token name',
+            ticker: 'TokenTicker',
+            owner: CONTRACT_OWNER,
+            emission: EMISSION,
+            type: 'token',
+        };
+    }
+}
+
+//Передача класса контракта в управление виртуальной машине
+global.registerContract(TestToken);`
