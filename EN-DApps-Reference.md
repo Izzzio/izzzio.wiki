@@ -72,3 +72,82 @@ class TestDApp extends DApp {
 
 }
 ```
+
+### assert
+Require path: `modules/testing/assert`
+
+> The implementation is identical to the implementation inside EcmaContract environment.
+
+Provides functionality for checking any conditions. Failure to comply with these conditions leads to the throwing of an exception and termination of the contract/DApp call with an error. For the contracts the state is rolled back to the state before the call.
+
+***
+
+Assertion for statement is equals to **true**
+
+**assert(statement[, message])**
+
+Args:
+* **statement** – Checking statement
+* **message** – Message if statement are incorrect
+
+**Throws:** Exception
+
+***
+
+Check is element defined
+
+**defined(statement[, message])**
+
+Args:
+* **statement** – Checking statement
+* **message** – Message if statement are incorrect
+
+**Throws:** Exception
+
+***
+Checks is a > b
+
+**gt(a, b[, message])**
+
+Args:
+* **a** – First element
+* **b** – Second element
+* **message** – Message if statement are incorrect
+
+**Throws:** Exception
+
+***
+Checks is a < b
+
+**lt(a, b[, message])**
+
+Args:
+* **a** – First element
+* **b** – Second element
+* **message** – Message if statement are incorrect
+
+**Throws:** Exception
+
+***
+Assertion for statement is equals to **true**. Alias for **assert**
+
+**true(statement[, message])**
+
+Args:
+* **statement** – Checking statement
+* **message** – Message if statement are incorrect
+
+**Throws:** Exception
+
+***
+Assertion for statement is equals to **false**.
+
+**false(statement[, message])**
+
+Args:
+* **statement** – Checking statement
+* **message** – Message if statement are incorrect
+
+**Throws:** Exception
+
+***
