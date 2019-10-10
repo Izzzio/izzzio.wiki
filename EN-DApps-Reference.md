@@ -297,7 +297,7 @@ Args:
 **Returns**: Block object with transaction
 ***
 Example:
-```javasctipt
+```javascript
 const DApp = require(global.PATH.mainDir + '/app/DApp');
 const TokenContractConnector = require(global.PATH.mainDir + '/modules/smartContracts/connectors/TokenContractConnector');
 
