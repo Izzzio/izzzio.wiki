@@ -26,3 +26,7 @@ These recommendations will avoid most of the mistakes in designing and writing a
 * Perform contract execution environment checks using assert and others
 * Important data, such as the address of the contract holder, should be determined in advance in a constant before the contract class
 * Remember that the data recorded on the blockchain is open and accessible to everyone.
+
+## Optimization
+* Minimize reading and writing data to stored objects KeyValue, TypedKeyValue, BlockchainArray, BlockchainMap
+* Minimize or not use loops with iteration of an indefinite or very large number of elements
