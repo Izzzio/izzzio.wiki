@@ -37,21 +37,21 @@ The IZZZIO blockchain uses its own standard for describing token contracts, simi
 
 An example of a simple token that complies with the IZ3T standard and security recommendations:
 
-```
-//Определение размера эмиссии
+```javascript
+//Tokens emission amount
 const EMISSION = 10000;
 
-//Определение адреса владельца контракта
+//Owner address
 const CONTRACT_OWNER = 'SOME_ADDR';
 
 class TestToken extends TokenContract{
 
-    //Инициализация токена. Обратите внимание, что init используется в качестве конструктора
+    //Inititalization. Note that init is used as a constructor
     init() {
         super.init(EMISSION);
     }
 
-    //Свойство данных о контракте
+    //Contract data property
     get contract() {
         return {
             name: 'Token name',
@@ -63,6 +63,6 @@ class TestToken extends TokenContract{
     }
 }
 
-//Передача класса контракта в управление виртуальной машине
+//Register contract class in virtual environment
 global.registerContract(TestToken);
 ```
