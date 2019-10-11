@@ -1,4 +1,6 @@
 ### IZZZIO Docs in English
+[0. Home](Home)
+
 [1. Configuration](EN-Configuration)
 
 [2. Starting custom network](EN-Starting-custom-network)
@@ -10,3 +12,8 @@
 [4. EcmaContracts](EN-EcmaContracts)
 
 [  4.1 EcmaContracts Reference](EN-EcmaContracts-Reference)
+
+### IZZZIO на Русском
+[0. Домашняя](Домашняя)
+
+[1. Конфигурация](RU---Конфигурация)
