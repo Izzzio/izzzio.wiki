@@ -18,8 +18,8 @@
 
 [1. Конфигурация](RU---Конфигурация)
 
-[5. Node.js API](RU---Node.js API)
+[5. Node.js API](RU---Node.js-API)
 
-[6. PHP API](RU---PHP API)
+[6. PHP API](RU---PHP-API)
 
-[7. JSON RPC API](RU---JSON RPC API)
+[7. JSON RPC API](RU---JSON-RPC-API)
