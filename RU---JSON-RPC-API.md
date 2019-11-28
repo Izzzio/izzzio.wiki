@@ -7,7 +7,7 @@
 
 
 *  **GET**	/getInfo
-*  **GET**	/getBlock/_:id:_
+*  **GET**	/getBlock/_:id :_
 *  **GET**	/isReadyForTransaction
 *  **POST**	/createWallet
 *  **POST**	/resyncBlockchain
@@ -19,7 +19,7 @@
 
 Получение информации о текущем узле блокчейн
 
-**GET**/getBlock/:id:
+**GET**/getBlock/:id :
 
 Получение объекта блока по номеру
 
