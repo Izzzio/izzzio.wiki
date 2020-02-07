@@ -81,15 +81,15 @@ POST параметры:
 
 
 
-*  **POST 	**contracts/ecma/deployContract
-*  **GET 	**contracts/ecma/getContractInfo/_:contractAddress:_
-*  **GET 	**contracts/ecma/getContractProperty/_:contractAddress:/:property:_
-*  **POST 	**contracts/ecma/callMethod/_:contractAddress:/:method:_
-*  **POST 	**contracts/ecma/deployMethod/_:contractAddress:/:method:_
-*  **POST 	**contracts/ecma/deploySignedMethod/_:contractAddress:_
-*  **GET**/contracts/ecma/getInfo
+*  **POST** /contracts/ecma/deployContract
+*  **GET** /contracts/ecma/getContractInfo/_:contractAddress:_
+*  **GET** /contracts/ecma/getContractProperty/_:contractAddress:/:property:_
+*  **POST** /contracts/ecma/callMethod/_:contractAddress:/:method:_
+*  **POST** /contracts/ecma/deployMethod/_:contractAddress:/:method:_
+*  **POST** /contracts/ecma/deploySignedMethod/_:contractAddress:_
+*  **GET** /contracts/ecma/getInfo
 
-**POST**contracts/ecma/deployContract
+**POST** /contracts/ecma/deployContract
 
 Запуск нового контракта в сеть
 
@@ -100,7 +100,7 @@ POST параметры:
 *  **resourceRent**- Число (от 0 и более). Количество токенов выделяемых для аренды ресурсов
 *  **source**- Строка. Исходный JavaScript код смарт контракта
 
-**POST**contracts/ecma/deployContract  _Альтернативный способ вызова_
+**POST** /contracts/ecma/deployContract  _Альтернативный способ вызова_
 
 Запуск нового контракта в сеть с помощью подписанного блока
 
@@ -111,7 +111,7 @@ POST параметры:
 *  **resourceRent**- Число (от 0 и более). Количество токенов выделяемых для аренды ресурсов
 *  **source**- JSON объект, содержащий подписанный блок запуска контракта
 
-**GET**contracts/ecma/getContractInfo/:contractAddress
+**GET** /contracts/ecma/getContractInfo/:contractAddress
 
 Получение информации о контракте
 
@@ -121,7 +121,7 @@ GET параметры:
 
 *  **contractAddress**- Строка. Адрес контракта
 
-**GET**contracts/ecma/getContractProperty/:contractAddress:/:property
+**GET** /contracts/ecma/getContractProperty/:contractAddress:/:property
 
 Получение значения свойства контракта
 
@@ -132,7 +132,7 @@ GET параметры:
 *  **contractAddress**- Строка. Адрес контракта
 *  **property**- Строка. Название свойства
 
-**POST**contracts/ecma/callMethod/:contractAddress:/:method:
+**POST** /contracts/ecma/callMethod/:contractAddress:/:method:
 
 Вызов метода контракта, с последующим откатом изменений, и возвратом результата вызова или ошибки
 
@@ -149,7 +149,7 @@ POST параметры:
 
 *  **argsEncoded**- Строка. JSON сериализованное значение со списком аргумента вызова
 
-**POST**contracts/ecma/deployMethod/:contractAddress:/:method:
+**POST** /contracts/ecma/deployMethod/:contractAddress:/:method:
 
 Вызов метода контракта, с последующей записью изменений в цепочку блоков. Возвращает содержимое нового блока или ошибку.
 
@@ -166,7 +166,7 @@ POST параметры:
 
 *   argsEncoded - Строка. JSON сериализованное значение со списком аргумента вызова
 
-**POST**contracts/ecma/deploySignedMethod/:contractAddress:
+**POST** /contracts/ecma/deploySignedMethod/:contractAddress:
 
 Вызов метода контракта, с последующей записью изменений в цепочку блоков. В отличии от deployMethod принимает на вход подписанный блок EcmaContractCallBlock
 
@@ -182,6 +182,6 @@ POST параметры:
 
 *  **source**- Строка. JSON сериализованный объект подписанного блока
 
-**GET**/contracts/ecma/getInfo
+**GET** /contracts/ecma/getInfo
 
 Получение информации о последнем блоке сети
