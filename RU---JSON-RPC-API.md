@@ -29,23 +29,23 @@ GET параметры:
 
 *  **id**- Строка. Index блока
 
-**GET**/isReadyForTransaction
+**GET** /isReadyForTransaction
 
 Возвращает true или false. Проверка завершенности синхронизации, готовность узла создавать новые транзакции.
 
-**POST**/createWallet
+**POST** /createWallet
 
 Создает новый кошелек с генерацией приватного и публичного ключа. Возвращает структуру Wallet
 
-**POST**/resyncBlockchain
+**POST** /resyncBlockchain
 
 Запуск пересчёта цепочки блоков
 
-**GET**/downloadWallet
+**GET** /downloadWallet
 
 Возвращает файл текущего кошелька с публичным и приватным ключом
 
-**POST**/restoreWallet
+**POST** /restoreWallet
 
 Загружает структуру кошелька как основную
 
@@ -83,6 +83,7 @@ POST параметры:
 
 *  **POST** /contracts/ecma/deployContract
 *  **GET** /contracts/ecma/getContractInfo/_:contractAddress:_
+*  **GET** /contracts/ecma/contractExists/_:contractAddress:_
 *  **GET** /contracts/ecma/getContractProperty/_:contractAddress:/:property:_
 *  **POST** /contracts/ecma/callMethod/_:contractAddress:/:method:_
 *  **POST** /contracts/ecma/deployMethod/_:contractAddress:/:method:_
@@ -114,6 +115,16 @@ POST параметры:
 **GET** /contracts/ecma/getContractInfo/:contractAddress
 
 Получение информации о контракте
+
+GET параметры:
+
+
+
+*  **contractAddress**- Строка. Адрес контракта
+
+**GET** /contracts/ecma/contractExists/:contractAddress
+
+Возвращает true - если контракт по этому адресу существует. Иначе false
 
 GET параметры:
 
