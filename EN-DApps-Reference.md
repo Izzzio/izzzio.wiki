@@ -53,6 +53,14 @@ Args:
 * data (string) – Fatal error message
 
 ***
+**fatalFall(data)**
+
+Shows error message and call process.exit(1)
+
+Args:
+* data (string) – Fatal error message
+
+***
 **warning(data)**
 
 Args:
